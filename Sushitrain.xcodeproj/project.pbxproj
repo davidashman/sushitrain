@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		63E6ED3F2F058507004F9A92 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65AE12142C39F0CD00E721D4 /* UniformTypeIdentifiers.framework */; };
+		63E6ED4B2F058507004F9A92 /* SushitrainFileProvider.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 63E6ED3E2F058507004F9A92 /* SushitrainFileProvider.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		6505643D2CA98930009FFFB9 /* GridFilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6505643C2CA9892D009FFFB9 /* GridFilesView.swift */; };
 		6505643F2CA98D22009FFFB9 /* ThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6505643E2CA98D1F009FFFB9 /* ThumbnailView.swift */; };
 		650615872C3B3676002B6EE6 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 650615862C3B3676002B6EE6 /* BrowserView.swift */; };
@@ -73,6 +75,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		63E6ED492F058507004F9A92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65AE11F12C39EE0E00E721D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 63E6ED3D2F058507004F9A92;
+			remoteInfo = SushitrainFileProvider;
+		};
 		65AE12512C3A7ED400E721D4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 65AE11F12C39EE0E00E721D4 /* Project object */;
@@ -89,6 +98,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
+				63E6ED4B2F058507004F9A92 /* SushitrainFileProvider.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -96,6 +106,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		63E6ED3E2F058507004F9A92 /* SushitrainFileProvider.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SushitrainFileProvider.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		6505643C2CA9892D009FFFB9 /* GridFilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridFilesView.swift; sourceTree = "<group>"; };
 		6505643E2CA98D1F009FFFB9 /* ThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailView.swift; sourceTree = "<group>"; };
 		650615862C3B3676002B6EE6 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
@@ -165,7 +176,36 @@
 		65F825EB2CAF1E0600564F57 /* AddressesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressesView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		63E6ED4C2F058507004F9A92 /* Exceptions for "SushitrainFileProvider" folder in "SushitrainFileProvider" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 63E6ED3D2F058507004F9A92 /* SushitrainFileProvider */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		63E6ED402F058507004F9A92 /* SushitrainFileProvider */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				63E6ED4C2F058507004F9A92 /* Exceptions for "SushitrainFileProvider" folder in "SushitrainFileProvider" target */,
+			);
+			path = SushitrainFileProvider;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
+		63E6ED3B2F058507004F9A92 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63E6ED3F2F058507004F9A92 /* UniformTypeIdentifiers.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		65AE11F62C39EE0E00E721D4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -184,6 +224,7 @@
 				658155A42E76D1B60040332B /* SushitrainGlass.icon */,
 				6506158A2C3C4EA9002B6EE6 /* Localizable.xcstrings */,
 				65AE11FB2C39EE0E00E721D4 /* Sushitrain */,
+				63E6ED402F058507004F9A92 /* SushitrainFileProvider */,
 				65AE12132C39F0CD00E721D4 /* Frameworks */,
 				65AE11FA2C39EE0E00E721D4 /* Products */,
 			);
@@ -193,6 +234,7 @@
 			isa = PBXGroup;
 			children = (
 				65AE11F92C39EE0E00E721D4 /* Synctrain.app */,
+				63E6ED3E2F058507004F9A92 /* SushitrainFileProvider.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -303,6 +345,28 @@
 /* End PBXLegacyTarget section */
 
 /* Begin PBXNativeTarget section */
+		63E6ED3D2F058507004F9A92 /* SushitrainFileProvider */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63E6ED4D2F058507004F9A92 /* Build configuration list for PBXNativeTarget "SushitrainFileProvider" */;
+			buildPhases = (
+				63E6ED3A2F058507004F9A92 /* Sources */,
+				63E6ED3B2F058507004F9A92 /* Frameworks */,
+				63E6ED3C2F058507004F9A92 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				63E6ED402F058507004F9A92 /* SushitrainFileProvider */,
+			);
+			name = SushitrainFileProvider;
+			packageProductDependencies = (
+			);
+			productName = SushitrainFileProvider;
+			productReference = 63E6ED3E2F058507004F9A92 /* SushitrainFileProvider.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		65AE11F82C39EE0E00E721D4 /* Synctrain */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 65AE12072C39EE0F00E721D4 /* Build configuration list for PBXNativeTarget "Synctrain" */;
@@ -316,6 +380,7 @@
 			);
 			dependencies = (
 				65AE12522C3A7ED400E721D4 /* PBXTargetDependency */,
+				63E6ED4A2F058507004F9A92 /* PBXTargetDependency */,
 			);
 			name = Synctrain;
 			productName = Sushitrain;
@@ -329,9 +394,12 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1540;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					63E6ED3D2F058507004F9A92 = {
+						CreatedOnToolsVersion = 26.2;
+					};
 					65AE11F82C39EE0E00E721D4 = {
 						CreatedOnToolsVersion = 15.4;
 					};
@@ -360,11 +428,19 @@
 			targets = (
 				65AE11F82C39EE0E00E721D4 /* Synctrain */,
 				65AE124B2C3A7E7700E721D4 /* SushitrainCore */,
+				63E6ED3D2F058507004F9A92 /* SushitrainFileProvider */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		63E6ED3C2F058507004F9A92 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		65AE11F72C39EE0E00E721D4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -382,6 +458,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		63E6ED3A2F058507004F9A92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		65AE11F52C39EE0E00E721D4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -446,6 +529,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		63E6ED4A2F058507004F9A92 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 63E6ED3D2F058507004F9A92 /* SushitrainFileProvider */;
+			targetProxy = 63E6ED492F058507004F9A92 /* PBXContainerItemProxy */;
+		};
 		65AE12522C3A7ED400E721D4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			platformFilter = ios;
@@ -455,6 +543,70 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		63E6ED4E2F058507004F9A92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SushitrainFileProvider/SushitrainFileProvider.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 67;
+				DEVELOPMENT_TEAM = TMQN465BP2;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SushitrainFileProvider/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SushitrainFileProvider;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashman.sushitrain.SushitrainFileProvider;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		63E6ED4F2F058507004F9A92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SushitrainFileProvider/SushitrainFileProvider.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 67;
+				DEVELOPMENT_TEAM = TMQN465BP2;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SushitrainFileProvider/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SushitrainFileProvider;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashman.sushitrain.SushitrainFileProvider;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		65AE12052C39EE0F00E721D4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -589,7 +741,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 67;
-				DEVELOPMENT_TEAM = 2N89DJPQ2P;
+				DEVELOPMENT_TEAM = TMQN465BP2;
 				ENABLE_APP_SANDBOX = YES;
 				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
 				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
@@ -615,9 +767,10 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 2.3;
-				PRODUCT_BUNDLE_IDENTIFIER = "nl.t-shaped.Sushitrain";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashman.sushitrain;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
@@ -637,7 +790,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 67;
-				DEVELOPMENT_TEAM = 2N89DJPQ2P;
+				DEVELOPMENT_TEAM = TMQN465BP2;
 				ENABLE_APP_SANDBOX = YES;
 				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
 				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
@@ -663,9 +816,10 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 2.3;
-				PRODUCT_BUNDLE_IDENTIFIER = "nl.t-shaped.Sushitrain";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashman.sushitrain;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
@@ -708,6 +862,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		63E6ED4D2F058507004F9A92 /* Build configuration list for PBXNativeTarget "SushitrainFileProvider" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63E6ED4E2F058507004F9A92 /* Debug */,
+				63E6ED4F2F058507004F9A92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		65AE11F42C39EE0E00E721D4 /* Build configuration list for PBXProject "Sushitrain" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

@@ -8,6 +8,7 @@ import SwiftUI
 import BackgroundTasks
 import Combine
 import AppIntents
+import FileProvider
 
 @main
 struct SushitrainApp: App {
@@ -33,6 +34,14 @@ struct SushitrainApp: App {
 	#endif
 
 	init() {
+        NSFileProviderManager.add(NSFileProviderDomain(identifier: NSFileProviderDomainIdentifier(rawValue: "com.ashman.sushitrain"), displayName: "Sushitrain")) { error in
+            if let error = error {
+                print("Failed to add domain: \(error)")
+            } else {
+                print("Domain added successfully")
+            }
+        }
+        
 		// Install uncaught exception handler
 		NSSetUncaughtExceptionHandler { e in
 			Log.warn(

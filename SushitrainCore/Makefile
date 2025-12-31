@@ -31,4 +31,4 @@ build/SushitrainCore.xcframework: src/*.go Makefile go.mod notices.html
 install: build
 
 clean:
-	rm -rf build/* notices.html
+	rm -rf build/*
